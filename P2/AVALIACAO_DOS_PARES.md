@@ -1,3 +1,5 @@
+CASO TENHA MAIS DÚVIDAS APÓS LER ESSE ARQUIVO, ENTRE EM CONTATO PELO CHAT DO HBR!!
+
 # Guia de Avaliação por Pares — Projeto P2 (LLM & RAG)
 
 Este guia foi preparado para facilitar a revisão deste repositório tanto para colegas que desejam **auditar as evidências já geradas** quanto para quem deseja **executar os experimentos localmente**.
