@@ -1,3 +1,5 @@
+🌎 **Idioma:** [English](./README.md) | Português (Brasil)
+
 # Curso de IA LLM - Softex Campinas
 
 Este repositório contém as atividades e projetos desenvolvidos durante o curso de IA LLM.
